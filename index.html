@@ -243,6 +243,8 @@
   .notes b{display:block;margin-bottom:4px}
   .notes ul{margin:0;padding-left:18px;color:var(--muted)}
   .credit{text-align:center;color:var(--muted);font-size:12.5px;padding:0 20px calc(28px + env(safe-area-inset-bottom));margin-top:-36px}
+  .credit-more{margin-top:6px}
+  .credit-more a{color:var(--accent);text-decoration:underline}
   .credit-link{background:none;border:0;padding:0;font:inherit;color:var(--accent);text-decoration:underline;cursor:pointer;min-height:0}
   .jvl-contact{width:min(440px,calc(100vw - 24px));padding:0;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
   .jvl-contact::backdrop{background:rgba(5,12,24,.55)}
@@ -490,7 +492,9 @@ ESC261113	13-Nov-2026	Fri	1	Norwegian Escape	Port Canaveral, FL	…	07:00	16:00	
     <div class="notes" id="resNotes"></div>
   </section>
 </main>
-<footer class="credit">Made by JVL - Broadcast · <button type="button" class="credit-link" id="jvlContactOpen">Contact me</button></footer>
+<footer class="credit">Made by JVL - Broadcast · <button type="button" class="credit-link" id="jvlContactOpen">Contact me</button>
+  <div class="credit-more">More from JVL: <a href="https://movieposter.emozailanada.workers.dev/" target="_blank" rel="noopener">Coming Up Next – Movie Slide Maker</a> · <a href="https://slateandsignal.emozailanada.workers.dev/" target="_blank" rel="noopener">Slate &amp; Signal</a></div>
+</footer>
 <dialog id="posterDlg" class="poster-dlg" aria-labelledby="posterTitle">
   <div class="poster-bar"><h3 id="posterTitle">Game times — ready to share</h3><button type="button" class="small" id="posterClose" aria-label="Close">✕</button></div>
   <div class="poster-view"><img id="posterImg" alt="Game times in ship time"></div>
